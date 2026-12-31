@@ -102,6 +102,11 @@ YouTube Shorts hiện giới hạn tối đa 3 phút ([Help](https://support.goo
 
 Nguồn: [YouTube retention](https://support.google.com/youtube/answer/9314415), [YouTube metrics](https://support.google.com/youtube/answer/12220281). Theo [YouTube monetization guidelines](https://support.google.com/youtube/answer/1311392), nội dung có câu chuyện riêng và giá trị giải trí là khác với nội dung sản xuất hàng loạt chỉ đổi chi tiết; không đảm bảo kiếm tiền. Kiểm tra quy định AI disclosure và quyền sử dụng trước khi phát hành.
 
+### Checklist trước khi đăng Facebook — cập nhật 31/12/2026
+- Hình hoạt hình không tự động được miễn khai báo: Meta yêu cầu dùng công cụ khai báo/gắn nhãn cho nội dung hữu cơ có video giống thật hoặc âm thanh nghe như người thật được tạo/chỉnh sửa kỹ thuật số. Vì vậy hãy kiểm tra tùy chọn khai báo AI trong trình đăng khi dùng giọng TTS tạo sinh nghe tự nhiên; chú thích chuyện hư cấu giúp làm rõ nội dung, nhưng không thay thế nhãn nền tảng. [Tiêu chí của Meta](https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/).
+- Bản cập nhật ngày 02/12/2026 cho biết nội dung AI thực tế thuộc diện phải khai báo nhưng thiếu nhãn, và trong một số trường hợp cả tài khoản liên quan, có thể không đủ điều kiện được đề xuất. Khi nhận thông báo giới hạn, dùng chức năng tự khai báo hoặc yêu cầu xem xét nếu nhận định sai. Không tự kết luận video bị giảm reach chỉ vì sử dụng AI. [Thông báo cập nhật của Meta](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/).
+- Trước khi xuất bản: xác nhận quyền của giọng/asset, xem thử đúng thời lượng và âm thanh, kiểm tra nhãn AI, đối tượng và cách hiển thị phụ đề. Quyền sử dụng giọng và nghĩa vụ khai báo nền tảng là hai việc khác nhau.
+
 ## 8. Thang duyệt nội bộ (không phải số liệu nền tảng)
 Chấm 0–2 mỗi mục trước khi render:
 1. Hook cụ thể, hấp dẫn và trung thực.
