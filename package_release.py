@@ -11,7 +11,7 @@ skip={'.git','__pycache__','node_modules','.venv','work','raw','preview','segmen
 with ZipFile(out,'w',ZIP_DEFLATED,compresslevel=6) as z:
  for f in sorted(src.rglob('*')):
   if not f.is_file() or f.is_symlink() or any(x in skip or x.startswith('.env') for x in f.relative_to(src).parts):continue
-  if f.suffix in ('.pyc','.onnx','.wav','.zip'):continue
+  if f.suffix in ('.pyc','.onnx','.wav','.mp3','.m4a','.aac','.flac','.ogg','.zip','.safetensors','.pt','.pth'):continue
   z.write(f,f.relative_to(root))
 with ZipFile(out) as z:
  assert z.testzip() is None and 'animation-video-studio/SKILL.md' in z.namelist()

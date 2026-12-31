@@ -1,43 +1,38 @@
-# Animation Video Studio v1.0
-
+# Animation Video Studio v1.1
 Bộ skill dựng video hoạt hình từ một chủ đề cho Dot và các trợ lý AI có môi trường thực thi.
 
-**[⬇ Tải toàn bộ skill v1.0 (ZIP)](./Animation-Video-Studio-v1.0.zip)**
+**[⬇ Tải toàn bộ skill v1.1 (ZIP)](./Animation-Video-Studio-v1.1.zip)**
 
-## 4 phong cách
+## 7 dạng sản xuất · 4 renderer
 
-| Mã | Phong cách | Phù hợp |
+| Mã | Dạng video | Phù hợp |
 |---|---|---|
 | 01 | Hoạt hình 2D minh họa | Kiến thức đời sống, sơ đồ đơn giản |
 | 02 | Hoạt hình 2.5D ghép lớp | Bối cảnh 3D và nhân vật 2D |
 | 03 | Hoạt hình 2.5D Blender tích hợp | Cơ chế, máy móc, mô hình cắt lớp |
-| 04 | Hoạt hình 3D bằng code (Three.js/WebGL) | Kể chuyện, nhân vật diễn xuất, góc máy linh hoạt |
+| 04 | Hoạt hình 3D bằng code (Three.js/WebGL) | Kể chuyện, diễn xuất, góc máy linh hoạt |
+| 05 | 2D sitcom hài | Nhân vật cố định, tình huống đời thường, cú chốt hài |
+| 06 | 2D POV kể chuyện cảm xúc | Độc thoại, diễn biến, dư âm cảm xúc |
+| 07 | 2D POV drama gay cấn | Hook, xung đột, manh mối, cú lật, kịch bản dài 3–5 phút |
 
-![Bốn phong cách — khung hình kiểm thử](comparison.jpg)
+05–07 dùng chung renderer 2D, khác nhau cách viết và đạo diễn. Không phải 7 engine riêng.
 
-## Cách dùng với Dot
+![Bảy dạng — khung hình kiểm thử](animation-video-studio/demos/comparison-v1.1.jpg)
 
-1. Tải ZIP và gửi vào cuộc trò chuyện với Dot.
-2. Yêu cầu Dot đọc `SKILL.md`, giải nén trên máy dựng và chạy thử renderer phù hợp.
-3. Đưa chủ đề và chọn phong cách.
+## Dùng với Dot
+1. Tải ZIP và gửi vào chat của Dot.
+2. Yêu cầu đọc SKILL.md, giải nén trên máy dựng, thử mode phù hợp.
+3. Đưa chủ đề, chọn phong cách và giọng có quyền sử dụng.
 
-**Prompt mẫu:**
+**Prompt mẫu:** "Hãy đọc bộ skill Animation Video Studio trong ZIP. Dựng video MP4 hoàn chỉnh theo chủ đề và mode tôi chọn, có giọng phù hợp, hoạt hình, hiệu ứng âm thanh khớp hành động, kiểm tra chất lượng trước khi gửi."
 
-> Hãy đọc bộ skill Animation Video Studio trong file ZIP. Dùng nó để dựng video MP4 hoàn chỉnh về chủ đề tôi cung cấp, có lời đọc tiếng Việt, ví dụ minh họa, hình ảnh chuyển động và kiểm tra chất lượng.
+## Nâng cấp v1.1
+- Thêm ba recipe storytelling, rig nhân vật đa tư thế, storyboard generic, renderer 2D theo từng shot, demo câm.
+- Tối ưu đồng bộ lời thoại nhiều nhân vật, silent action, cache theo fingerprint, camera subpixel, giữ kích thước và phụ kiện, Foley nối cảnh và mixer.
+- Cập nhật QC tư thế nằm, nét mặt, âm báo thức và nhịp phản ứng. Không đóng gói giọng clone/voice sample hay meme chưa xác minh quyền.
 
-## Mã nguồn và phiên bản
-
-- [Xem SKILL.md](animation-video-studio/SKILL.md) và [toàn bộ mã nguồn](animation-video-studio/).
-- Thư mục `animation-video-studio/` là bản nguồn cần chỉnh sửa và theo dõi bằng Git.
-- ZIP v1.0 là bản phân phối cố định, để thuận tiện tải về và gửi cho Dot.
-- Khi nâng cấp: chỉnh sửa mã nguồn, kiểm thử rồi đóng gói ZIP phiên bản mới.
-
-## Bên trong ZIP
-
-- `SKILL.md` điều phối bốn phong cách.
-- `references/` hướng dẫn kịch bản, hình ảnh, âm thanh, dựng và QC.
-- `scripts/` mã thực thi, dựng, đồng bộ narration và xuất MP4.
-- `assets/` rig nhân vật, cảnh Three.js, mã tham khảo Blender 2.5D.
-- `demos/` bốn clip kiểm thử (không lời đọc) và kết quả kiểm tra.
-
-Cả bốn renderer đã được chạy thử xuất MP4 trong môi trường Linux cloud. Chất lượng và thời gian dựng thực tế phụ thuộc vào tài nguyên, công cụ và khả năng của trợ lý. ZIP không tự cài skill và không chứa bộ giọng clone, tài khoản, khóa API hoặc model weights. Các dependency được tải riêng và tuân thủ giấy phép của chúng.
+## Mã nguồn & phiên bản
+- [SKILL.md](animation-video-studio/SKILL.md) | [Mã nguồn sửa trực tiếp](animation-video-studio/) | [Kết quả kiểm thử](animation-video-studio/demos/TEST-RESULTS.md)
+- Thư mục nguồn là bản duy trì chính; ZIP là bản phân phối. V1.0 vẫn lưu [ở đây](Animation-Video-Studio-v1.0.zip).
+- Khi nâng cấp, sửa từng file, chạy smoke và kiểm thử, đóng gói bằng package_release.py.
+- Các clip mẫu không có lời đọc; chất lượng thực tế phụ thuộc chủ đề, máy và tool. ZIP không tự động cài skill, không chứa model weights hay khóa API.

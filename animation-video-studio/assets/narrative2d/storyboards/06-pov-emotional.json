@@ -1,0 +1,5 @@
+[
+ {"id":"hook","bg":"office","speaker":"narrator","text":"Tôi cứ tưởng chiếc ô bị bỏ quên.","preview_seconds":2.7,"cast":[{"name":"An","x":360,"h":600,"pose":"question","emotion":"confused"}],"props":[{"kind":"umbrella","x":560,"y":870,"w":125,"value":"closed"},{"kind":"letter","x":539,"y":742,"w":100,"label":"Cho bạn"}],"camera":{"push":0.04,"center":[500,700]}},
+ {"id":"reveal","bg":"desk","speaker":"narrator","text":"Trên bàn có một tờ giấy nhỏ.","preview_seconds":2.6,"props":[{"kind":"letter","x":360,"y":650,"w":360,"label":"Mai trời mưa."},{"kind":"umbrella","x":540,"y":845,"w":145,"value":"closed"}],"camera":{"push":0.08,"center":[360,650]}},
+ {"id":"payoff","bg":"office","speaker":"narrator","text":"Hóa ra ai đó đã nhớ đến mình.","preview_seconds":3,"cast":[{"name":"An","x":360,"h":600,"pose":"carry","emotion":"happy"}],"props":[{"kind":"umbrella","x":365,"y":740,"w":145,"value":"closed"}],"camera":{"push":0.055,"center":[360,670]}}
+]

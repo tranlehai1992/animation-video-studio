@@ -1,18 +1,17 @@
-# Animation Video Studio · Bộ skill dựng video 4 phong cách
-Version 1.0 — Portable skill, Vietnamese guide.
+# Animation Video Studio · 7 dạng sản xuất video
+Version 1.1; portable skill, Vietnamese guide.
 
-Cách dùng: gửi ZIP này cho người dùng Dot khác. Họ đính kèm ZIP vào cuộc trò chuyện với Dot, nói:
-> Hãy đọc toàn bộ SKILL.md trong ZIP Animation Video Studio, giải nén trên máy dựng của bạn, chạy thử một phong cách phù hợp, và dùng các hướng dẫn trong đó cho các video của tôi. Khi tôi đưa chủ đề mới, hãy dựng bản MP4 hoàn chỉnh bằng phong cách tôi chọn, có lời đọc tiếng Việt, ví dụ minh họa và kiểm tra chất lượng.
+7 dạng / 4 renderer:
+01 2D giải thích; 02 2.5D ghép lớp; 03 2.5D Blender tích hợp; 04 Three.js/WebGL 3D;
+05 sitcom hài 2D; 06 POV cảm xúc 2D; 07 POV drama 2D. 05–07 là workflow kể chuyện trên cùng 2D engine, không phải 3 engine độc lập.
 
-Nếu môi trường Codex hỗ trợ cài skill thư mục, người dùng có thể cài folder animation-video-studio theo quy trình được chính môi trường hỗ trợ. Việc gửi ZIP không tự động cài đặt skill vào mọi Dot hoặc cấp máy tính, phần mềm hay quyền truy cập. Nếu Dot không có môi trường thực thi, nó cần được kết nối hoặc dùng renderer được phép. Không cần API trả phí cho pipeline CPU này, nhưng công cụ, dung lượng và quyền tải dependency tùy tài khoản.
+Cách dùng với Dot: gửi ZIP này và nhờ đọc SKILL.md, giải nén trên máy dựng, thử đúng mode. Đưa chủ đề, phong cách và giọng được phép sử dụng. Skill không tự động cài vào mọi Dot, không cấp phần mềm, máy tính hay tài khoản; phụ thuộc khả năng môi trường. Đối với Codex hỗ trợ folder skill, cài folder animation-video-studio bằng cơ chế được môi trường hỗ trợ.
 
-Bốn phong cách: 01 2D minh họa, 02 2.5D ghép lớp, 03 2.5D Blender tích hợp, 04 3D bằng code (Three.js/WebGL). SKILL.md là phần điều phối; references/ hướng dẫn từng mode; scripts/ các tiện ích; assets/ rig gốc và mã dựng mẫu. Modules production-examples là mã học tập từ bản thành phẩm và cần điều chỉnh, không phải plug-in một nút bấm. Template 01–03 là starter tái xây dựng; 04 chứa scene production đầy đủ. Video minh họa trong thư mục demos/ chỉ là smoke test không có narration, không đại diện độ hoàn thiện video mới. 
+Entry point SKILL.md; references/ hướng dẫn từng mode; scripts/ công cụ dựng, sync narration, mix Foley và QC; assets/ rig generic, code scene gốc, production references. Demos/ là các mẫu câm kỹ thuật, không đại diện độ hoàn thiện hoặc audio của tập mới.
 
-Không đóng gói giọng đọc, weights, logo cá nhân, lịch sử chat, thông tin tài khoản hay asset bên ngoài chưa rõ giấy phép. Font Inter kèm OFL. Các dependency bên ngoài cần được tải riêng và tuân thủ giấy phép tương ứng.
+Không đóng gói giọng đọc, weights, mẫu clone, giọng/thư viện riêng của người dùng, meme recordings, logo cá nhân hay thông tin tài khoản. Font Inter kèm OFL. Dependency tải riêng, tuân thủ giấy phép. Có source cho âm phi nhạc tự tạo và mixer; phát hành với asset có quyền sử dụng phù hợp.
 
-## Chạy thử nhanh
-Cài Python dependencies từ requirements.txt trong môi trường riêng nếu cần. Cần FFmpeg/ffprobe, và Blender cho 02/03, hoặc Node + npm ci trong assets/webgl cho 04. Sau đó chạy:
-```sh
-python3 scripts/smoke.py --mode 01 --out work/smoke-01 --frames 30
-```
-Đổi 01 → 02, 03 hoặc 04. Thư mục --out phải mới/rỗng. Clip kỹ thuật này không có tiếng; khi sản xuất phải render toàn bộ timeline có giọng đọc đã kiểm tra.
+## Chạy thử
+Cần Python/Pillow/NumPy/SciPy, FFmpeg/ffprobe; Blender cho 02/03, Node + npm ci trong assets/webgl cho 04.
+    python3 scripts/smoke.py --mode 05 --out work/smoke-05 --frames 30
+Chọn mode 01–07. Khi sản xuất bản thật, dựng toàn bộ timeline có lời thoại/âm thanh đã kiểm tra. Các mode 05–07 dùng scripts/render_narrative.py và storyboard schema (references/narrative2d.md).

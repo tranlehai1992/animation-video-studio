@@ -1,0 +1,5 @@
+[
+ {"id":"hook","bg":"office-dark","speaker":"narrator","text":"Chiếc chìa khóa biến mất ngay trước cuộc họp.","preview_seconds":3.2,"cast":[{"name":"An","x":360,"h":600,"pose":"question","emotion":"worry"}],"props":[{"kind":"box","x":360,"y":995,"w":222,"label":"Hộp rỗng","value":"open"}],"camera":{"push":0.06,"center":[360,720]}},
+ {"id":"clue","bg":"desk-dark","speaker":"narrator","text":"Nhưng tôi thấy một sợi dây đỏ ở góc bàn.","preview_seconds":3,"props":[{"kind":"key","x":480,"y":740,"w":170,"value":"hidden"},{"kind":"letter","x":360,"y":625,"w":280,"label":"21:10"}],"camera":{"push":0.09,"center":[460,690]}},
+ {"id":"reveal","bg":"office-dark","speaker":"narrator","text":"Nó vẫn ở đây. Chỉ nằm trong một chiếc hộp khác.","preview_seconds":3.2,"cast":[{"name":"An","x":360,"h":600,"pose":"carry","emotion":"surprise"}],"props":[{"kind":"box","x":360,"y":740,"w":250,"label":"Hộp đỏ","value":"open"},{"kind":"key","x":360,"y":720,"w":100}],"camera":{"push":0.075,"center":[360,700]}}
+]
