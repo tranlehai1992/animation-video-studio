@@ -31,6 +31,10 @@ Bộ skill dựng video hoạt hình từ một chủ đề cho Dot và các tr�
 - Tối ưu đồng bộ lời thoại nhiều nhân vật, silent action, cache theo fingerprint, camera subpixel, giữ kích thước và phụ kiện, Foley nối cảnh và mixer.
 - Cập nhật QC tư thế nằm, nét mặt, âm báo thức và nhịp phản ứng. Không đóng gói giọng clone/voice sample hay meme chưa xác minh quyền.
 
+## Tài liệu học tập
+- [Playbook kịch bản drama MXH v1.0](docs/drama-script-playbook.md): nghiên cứu storytelling, hook, xung đột, manh mối, cú lật, kịch bản 3–5 phút và đo hiệu quả; bổ trợ mode 07.
+- Tài liệu cập nhật trực tuyến trên GitHub; ZIP phát hành v1.1 không đổi.
+
 ## Mã nguồn & phiên bản
 - [SKILL.md](animation-video-studio/SKILL.md) | [Mã nguồn sửa trực tiếp](animation-video-studio/) | [Kết quả kiểm thử](animation-video-studio/demos/TEST-RESULTS.md)
 - [Lịch sử cập nhật / Changelog](CHANGELOG.md) | [Commit history](https://github.com/tranlehai1992/animation-video-studio/commits/main/) | [Báo lỗi / góp ý](https://github.com/tranlehai1992/animation-video-studio/issues)

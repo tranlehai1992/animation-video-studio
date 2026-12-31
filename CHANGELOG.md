@@ -2,6 +2,10 @@
 
 Các thay đổi dưới đây được ghi nhận từ những commit và kết quả kiểm thử thực tế. Không dùng số issue để thay thế việc cập nhật mã nguồn.
 
+## Unreleased — Tài liệu
+
+- Bổ sung [Playbook kịch bản drama MXH v1.0](docs/drama-script-playbook.md) để tham khảo khi xây dựng nội dung mode 07. Không thay đổi renderer, source skill hay ZIP v1.1.
+
 ## v1.1 — 2026-12-31
 
 [Commit nâng cấp v1.1](https://github.com/tranlehai1992/animation-video-studio/commit/265451cc4e2e158b55e9162fe0e5e08ddce4bb71) · [ZIP hiện hành](Animation-Video-Studio-v1.1.zip)
