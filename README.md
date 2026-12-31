@@ -25,6 +25,13 @@ Bộ skill dựng video hoạt hình từ một chủ đề cho Dot và các tr�
 
 > Hãy đọc bộ skill Animation Video Studio trong file ZIP. Dùng nó để dựng video MP4 hoàn chỉnh về chủ đề tôi cung cấp, có lời đọc tiếng Việt, ví dụ minh họa, hình ảnh chuyển động và kiểm tra chất lượng.
 
+## Mã nguồn và phiên bản
+
+- [Xem SKILL.md](animation-video-studio/SKILL.md) và [toàn bộ mã nguồn](animation-video-studio/).
+- Thư mục `animation-video-studio/` là bản nguồn cần chỉnh sửa và theo dõi bằng Git.
+- ZIP v1.0 là bản phân phối cố định, để thuận tiện tải về và gửi cho Dot.
+- Khi nâng cấp: chỉnh sửa mã nguồn, kiểm thử rồi đóng gói ZIP phiên bản mới.
+
 ## Bên trong ZIP
 
 - `SKILL.md` điều phối bốn phong cách.

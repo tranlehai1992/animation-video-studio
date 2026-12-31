@@ -1,0 +1,11 @@
+[
+{"id":"hook","title":"CÙNG 10°C, SAO LẠI RÉT HƠN?","text":"Cùng mười độ C, sao đứng ngoài gió lại lạnh hơn hẳn?","note":"TÌNH HUỐNG MINH HỌA"},
+{"id":"shelter","title":"SAU TẤM CHẮN GIÓ","text":"Mình thử nép sau tấm chắn gió. Nhiệt kế vẫn chỉ mười độ, nhưng dễ chịu hơn hẳn.","note":"10°C • Ít gió"},
+{"id":"gust","title":"BƯỚC RA CHỖ CÓ GIÓ","text":"Vừa bước ra ngoài, gió thổi qua, Mình lại co ro. Nhiệt độ không khí vẫn như cũ.","note":"10°C • Có gió"},
+{"id":"calm","title":"KHÔNG KHÍ SÁT DA","text":"Cơ thể ta luôn truyền nhiệt ra môi trường lạnh hơn. Khi ít gió, lớp không khí sát da ấm dần lên, giúp hạn chế mất nhiệt.","note":"MÔ HÌNH ĐƠN GIẢN"},
+{"id":"flow","title":"GIÓ CUỐN LỚP KHÍ ẤM ĐI","text":"Gió liên tục cuốn lớp không khí ấm đó đi và đưa không khí lạnh tới thay thế. Vì thế, cơ thể mất nhiệt nhanh hơn.","note":"MÔ HÌNH ĐƠN GIẢN"},
+{"id":"bottles","title":"THỬ VỚI HAI CHAI NƯỚC","text":"Mình lấy hai chai nước ấm giống nhau, đậy kín, đặt trong cùng một phòng. Chỉ một chai được quạt thổi vào.","note":"MÔ PHỎNG THÍ NGHIỆM"},
+{"id":"cool","title":"CHAI CÓ GIÓ NGUỘI NHANH HƠN","text":"Sau một lúc, chai có gió sẽ nguội nhanh hơn. Nhưng cả hai đều tiến về nhiệt độ phòng. Quạt không làm nước lạnh hơn không khí.","note":"MINH HỌA • KHÔNG PHẢI SỐ ĐO"},
+{"id":"coat","title":"CHẮN GIÓ, HẠN CHẾ MẤT NHIỆT","text":"Đó là lý do áo khoác chắn gió rất hữu ích. Nó hạn chế luồng gió lùa qua lớp áo và giúp cơ thể giữ nhiệt.","note":"KÉO KÍN KHÓA ÁO"},
+{"id":"loop","title":"CÙNG 10°C, SAO LẠI RÉT HƠN?","text":"Mình hiểu rồi. Gió không nhất thiết làm nhiệt kế giảm, mà làm mình mất nhiệt nhanh hơn. Vậy nên mới có câu hỏi...","note":"TÌNH HUỐNG MINH HỌA"}
+]

@@ -1,0 +1,114 @@
+{
+  "frames": 1462,
+  "duration": 48.733333333333334,
+  "shots": [
+    {
+      "id": "hook",
+      "title": "CÙNG 10°C, SAO LẠI RÉT HƠN?",
+      "text": "Cùng mười độ C, sao đứng ngoài gió lại lạnh hơn hẳn?",
+      "note": "TÌNH HUỐNG MINH HỌA",
+      "a": 0,
+      "z": 90,
+      "length": 90,
+      "duration": 3.0,
+      "voice_seconds": 2.6275416666666667,
+      "voice_start": 0.09
+    },
+    {
+      "id": "shelter",
+      "title": "SAU TẤM CHẮN GIÓ",
+      "text": "Mình thử nép sau tấm chắn gió. Nhiệt kế vẫn chỉ mười độ, nhưng dễ chịu hơn hẳn.",
+      "note": "10°C • Ít gió",
+      "a": 90,
+      "z": 227,
+      "length": 137,
+      "duration": 4.566666666666666,
+      "voice_seconds": 4.188104166666666,
+      "voice_start": 0.09
+    },
+    {
+      "id": "gust",
+      "title": "BƯỚC RA CHỖ CÓ GIÓ",
+      "text": "Vừa bước ra ngoài, gió thổi qua, Mình lại co ro. Nhiệt độ không khí vẫn như cũ.",
+      "note": "10°C • Có gió",
+      "a": 227,
+      "z": 371,
+      "length": 144,
+      "duration": 4.8,
+      "voice_seconds": 4.2074375,
+      "voice_start": 0.09
+    },
+    {
+      "id": "calm",
+      "title": "KHÔNG KHÍ SÁT DA",
+      "text": "Cơ thể ta luôn truyền nhiệt ra môi trường lạnh hơn. Khi ít gió, lớp không khí sát da ấm dần lên, giúp hạn chế mất nhiệt.",
+      "note": "MÔ HÌNH ĐƠN GIẢN",
+      "a": 371,
+      "z": 561,
+      "length": 190,
+      "duration": 6.333333333333333,
+      "voice_seconds": 5.945520833333333,
+      "voice_start": 0.09
+    },
+    {
+      "id": "flow",
+      "title": "GIÓ CUỐN LỚP KHÍ ẤM ĐI",
+      "text": "Gió liên tục cuốn lớp không khí ấm đó đi và đưa không khí lạnh tới thay thế. Vì thế, cơ thể mất nhiệt nhanh hơn.",
+      "note": "MÔ HÌNH ĐƠN GIẢN",
+      "a": 561,
+      "z": 733,
+      "length": 172,
+      "duration": 5.733333333333333,
+      "voice_seconds": 5.3423125,
+      "voice_start": 0.09
+    },
+    {
+      "id": "bottles",
+      "title": "THỬ VỚI HAI CHAI NƯỚC",
+      "text": "Mình lấy hai chai nước ấm giống nhau, đậy kín, đặt trong cùng một phòng. Chỉ một chai được quạt thổi vào.",
+      "note": "MÔ PHỎNG THÍ NGHIỆM",
+      "a": 733,
+      "z": 907,
+      "length": 174,
+      "duration": 5.8,
+      "voice_seconds": 5.207604166666667,
+      "voice_start": 0.09
+    },
+    {
+      "id": "cool",
+      "title": "CHAI CÓ GIÓ NGUỘI NHANH HƠN",
+      "text": "Sau một lúc, chai có gió sẽ nguội nhanh hơn. Nhưng cả hai đều tiến về nhiệt độ phòng. Quạt không làm nước lạnh hơn không khí.",
+      "note": "MINH HỌA • KHÔNG PHẢI SỐ ĐO",
+      "a": 907,
+      "z": 1115,
+      "length": 208,
+      "duration": 6.933333333333334,
+      "voice_seconds": 6.356333333333334,
+      "voice_start": 0.09
+    },
+    {
+      "id": "coat",
+      "title": "CHẮN GIÓ, HẠN CHẾ MẤT NHIỆT",
+      "text": "Đó là lý do áo khoác chắn gió rất hữu ích. Nó hạn chế luồng gió lùa qua lớp áo và giúp cơ thể giữ nhiệt.",
+      "note": "KÉO KÍN KHÓA ÁO",
+      "a": 1115,
+      "z": 1285,
+      "length": 170,
+      "duration": 5.666666666666667,
+      "voice_seconds": 5.288770833333333,
+      "voice_start": 0.09
+    },
+    {
+      "id": "loop",
+      "title": "CÙNG 10°C, SAO LẠI RÉT HƠN?",
+      "text": "Mình hiểu rồi. Gió không nhất thiết làm nhiệt kế giảm, mà làm mình mất nhiệt nhanh hơn. Vậy nên mới có câu hỏi...",
+      "note": "TÌNH HUỐNG MINH HỌA",
+      "a": 1285,
+      "z": 1462,
+      "length": 177,
+      "duration": 5.9,
+      "voice_seconds": 5.519854166666667,
+      "voice_start": 0.09
+    }
+  ]
+}

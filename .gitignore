@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+.env
+.env.*
+work/
+raw/
+preview/
+segments/
+npm-debug.log*

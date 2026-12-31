@@ -1,0 +1,13 @@
+[
+{"id":"hook","title":"CHIẾC ĐỒNG HỒ KHÔNG PIN","text":"Ủa! Chiếc đồng hồ cũ này không có pin, sao nó vẫn có thể chạy được nhỉ?","pose":"curious","kind":"room"},
+{"id":"discover","title":"ĐỒNG HỒ ĐANG ĐỨNG IM","text":"Mình tìm thấy nó trên chiếc bàn cũ. Kim đồng hồ đã đứng yên, nhưng phía sau lại có một chỗ để vặn chìa khóa.","pose":"think","kind":"room"},
+{"id":"wind","title":"LÊN DÂY CÓT","text":"Mình thử lên dây cót. Chỉ một lúc sau, con lắc bắt đầu đung đưa, và chiếc đồng hồ lại tích tắc.","pose":"wind","kind":"room"},
+{"id":"inside","title":"BÊN TRONG CÓ GÌ?","text":"Thì ra với loại đồng hồ cơ lên dây cót này, năng lượng không đến từ pin. Nó được cất giữ trong một dải lò xo cuộn tròn.","kind":"mechanism"},
+{"id":"spring","title":"LÒ XO TÍCH TRỮ NĂNG LƯỢNG","text":"Khi ta lên dây, lò xo bị cuộn chặt lại. Khi nó dần bung ra, năng lượng được giải phóng và làm quay các bánh răng.","kind":"spring"},
+{"id":"gears","title":"BÁNH RĂNG TRUYỀN CHUYỂN ĐỘNG","text":"Bánh răng này kéo bánh răng kế tiếp. Tỉ số truyền khác nhau giúp các kim quay với tốc độ phù hợp. Nhưng còn một vấn đề nữa.","kind":"gears"},
+{"id":"runaway","title":"NẾU ĐỂ CÓT BUNG TỰ DO?","text":"Nếu không có cơ chế kiểm soát, dây cót có thể bung quá nhanh. Kim sẽ quay vù vù, chứ không còn đếm thời gian được nữa.","kind":"runaway"},
+{"id":"escape","title":"BỘ THOÁT GIỮ NHỊP","text":"Bí mật là bộ thoát. Nó lần lượt giữ rồi nhả bánh thoát theo nhịp dao động của con lắc, đồng thời truyền một chút năng lượng để duy trì chuyển động.","kind":"escape"},
+{"id":"pendulum","title":"TỪNG NHỊP TÍCH TẮC","text":"Cứ mỗi nhịp, bộ bánh răng lại tiến thêm một đoạn nhỏ. Dần dần, kim phút và kim giờ dịch chuyển đều đặn.","kind":"pendulum"},
+{"id":"toy","title":"GIỐNG MỘT MÓN ĐỒ CHƠI","text":"Mình nghĩ đến chiếc xe đồ chơi lên dây cót. Cả hai đều cất năng lượng trong lò xo, nhưng đồng hồ có thêm cơ chế giữ nhịp để không tiêu hết năng lượng một lượt.","pose":"toy","kind":"room"},
+{"id":"payoff","title":"CHIẾC ĐỒNG HỒ KHÔNG PIN","text":"Đến khi dây cót hết năng lượng, đồng hồ sẽ dừng lại và cần được lên dây tiếp. Lần đầu nhìn thấy chiếc đồng hồ này, Mình đã tự hỏi...","pose":"curious","kind":"room"}
+]

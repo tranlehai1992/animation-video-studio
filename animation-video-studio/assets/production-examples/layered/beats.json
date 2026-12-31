@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hook",
+    "title": "THẤY TRƯỚC, NGHE SAU?",
+    "text": "Pháo hoa đã nở rồi! Ơ, sao bây giờ Mình mới nghe tiếng nổ?",
+    "bg": "waterfront"
+  },
+  {
+    "id": "question",
+    "title": "BÍ MẬT NẰM Ở ĐƯỜNG ĐI",
+    "text": "Mình cứ tưởng pháo hoa phát sáng trước, rồi mới phát ra tiếng. Nhưng hai tín hiệu được tạo ra gần như cùng lúc.",
+    "bg": "waterfront"
+  },
+  {
+    "id": "race",
+    "title": "HAI TÍN HIỆU, HAI TỐC ĐỘ",
+    "text": "Khi pháo hoa bừng sáng, ánh sáng và sóng âm cùng lan ra mọi hướng. Nhưng chúng di chuyển với tốc độ rất khác nhau.",
+    "bg": "model"
+  },
+  {
+    "id": "light",
+    "title": "ÁNH SÁNG",
+    "text": "Ánh sáng trong không khí đi gần ba trăm nghìn ki lô mét mỗi giây. Với khoảng cách ngắm pháo hoa, mắt ta nhận được ánh sáng gần như ngay lập tức.",
+    "bg": "citylight"
+  },
+  {
+    "id": "sound",
+    "title": "ÂM THANH",
+    "text": "Còn âm thanh là dao động lan truyền qua không khí. Ở khoảng hai mươi độ C, nó chỉ đi được khoảng ba trăm bốn mươi ba mét mỗi giây.",
+    "bg": "particles"
+  },
+  {
+    "id": "compare",
+    "title": "CÙNG MỘT VỤ NỔ",
+    "text": "Thử đặt hai khán giả vào cùng một mô hình nhé. Một người cách nguồn sáng và âm một trăm bảy mươi mét, người kia cách sáu trăm tám mươi mét.",
+    "bg": "demo"
+  },
+  {
+    "id": "test",
+    "title": "THỬ NGHE HAI LẦN",
+    "text": "Cả hai gần như nhìn thấy ánh sáng cùng lúc. Nhưng người gần nghe tiếng sau khoảng nửa giây, còn người xa phải chờ khoảng hai giây.",
+    "bg": "demo"
+  },
+  {
+    "id": "proof",
+    "title": "XA GẤP 4, CHỜ LÂU GẤP 4",
+    "text": "Khoảng cách gấp bốn, thì thời gian âm thanh truyền đến cũng gấp bốn nếu điều kiện không khí giống nhau. Đây là ví dụ mô phỏng, không phải khoảng cách an toàn để xem pháo hoa.",
+    "bg": "demo"
+  },
+  {
+    "id": "clap",
+    "title": "ĐÂU CHỈ CÓ PHÁO HOA!",
+    "text": "Mình còn thấy điều tương tự khi nhìn ai đó vỗ tay từ rất xa. Mắt thấy hai tay chạm nhau trước, tai nghe tiếng vỗ sau.",
+    "bg": "park"
+  },
+  {
+    "id": "weather",
+    "title": "VÌ SAO CÓ LÚC TRỄ HƠN?",
+    "text": "Vì âm thanh truyền trong không khí, nhiệt độ và gió cũng có thể ảnh hưởng đến thời gian nó tới tai mình. Càng xa, độ trễ thường càng dễ nhận ra.",
+    "bg": "model"
+  },
+  {
+    "id": "payoff",
+    "title": "THẤY TRƯỚC, NGHE SAU?",
+    "text": "Vậy không phải pháo hoa bị lệch tiếng, mà là ánh sáng về đích trước âm thanh. Và khi ngước nhìn bầu trời giao thừa, Mình lại reo lên...",
+    "bg": "waterfront"
+  }
+]
