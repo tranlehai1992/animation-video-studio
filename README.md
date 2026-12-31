@@ -33,6 +33,7 @@ Bộ skill dựng video hoạt hình từ một chủ đề cho Dot và các tr�
 
 ## Mã nguồn & phiên bản
 - [SKILL.md](animation-video-studio/SKILL.md) | [Mã nguồn sửa trực tiếp](animation-video-studio/) | [Kết quả kiểm thử](animation-video-studio/demos/TEST-RESULTS.md)
+- [Lịch sử cập nhật / Changelog](CHANGELOG.md) | [Commit history](https://github.com/tranlehai1992/animation-video-studio/commits/main/) | [Báo lỗi / góp ý](https://github.com/tranlehai1992/animation-video-studio/issues)
 - Thư mục nguồn là bản duy trì chính; nhánh main chỉ giữ ZIP phiên bản mới nhất. Phiên bản cũ có thể truy cập từ lịch sử commit của GitHub.
 - Khi nâng cấp, sửa từng file, chạy smoke và kiểm thử, đóng gói bằng package_release.py và thay ZIP phân phối cũ bằng bản mới.
 - Các clip mẫu không có lời đọc; chất lượng thực tế phụ thuộc chủ đề, máy và tool. ZIP không tự động cài skill, không chứa model weights hay khóa API.
