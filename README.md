@@ -33,6 +33,7 @@ Bộ skill dựng video hoạt hình từ một chủ đề cho Dot và các tr�
 
 ## Tài liệu học tập
 - [Playbook kịch bản drama MXH v1.0](docs/drama-script-playbook.md): nghiên cứu storytelling, hook, xung đột, manh mối, cú lật, kịch bản 3–5 phút và đo hiệu quả; bổ trợ mode 07.
+- [Thiết kế explainer bằng HTML, Canvas và Three.js](docs/explainer-video-patterns.md): recipe cắt lớp, hình ảnh vật lý, camera, GLB và kiểm tra va chạm bố cục; nghiên cứu từ doorlessai/explainer-video.
 - Tài liệu cập nhật trực tuyến trên GitHub; ZIP phát hành v1.1 không đổi.
 
 ## Mã nguồn & phiên bản

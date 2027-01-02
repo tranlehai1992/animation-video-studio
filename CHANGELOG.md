@@ -4,6 +4,8 @@ Các thay đổi dưới đây được ghi nhận từ những commit và kết
 
 ## Unreleased — Tài liệu
 
+- 02/01/2027: thêm [ghi chú thiết kế explainer bằng code](docs/explainer-video-patterns.md), phân loại recipe, cổng kiểm chữ/obstacle và tiêu chí pilot GLB từ Blender sang WebGL; nghiên cứu mã/tài liệu, chưa chạy engine mới hoặc đổi ZIP.
+
 - 31/12/2026: thêm checklist công bố AI trên Facebook đối với giọng tổng hợp nghe tự nhiên, theo cập nhật Meta 02/12/2026; phân biệt quyền sử dụng và khai báo nền tảng.
 - Bổ sung [Playbook kịch bản drama MXH v1.0](docs/drama-script-playbook.md) để tham khảo khi xây dựng nội dung mode 07. Không thay đổi renderer, source skill hay ZIP v1.1.
 
